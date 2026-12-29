@@ -20,3 +20,12 @@ My name is Henrique Rodrigues, and I'm a front-end developer from Ourinhos, São
 </div>
 <br>
 <h3>Back-End</h3>
+<div align="center">
+  <img align="center" alt="NODEJS" src="https://img.shields.io/badge/node.js-339933?style=for-the-badge&logo=Node.js&logoColor=white">
+  <img align="center" alt="EXPRESS" src="https://img.shields.io/badge/express.js-000000?style=for-the-badge&logo=express&logoColor=white">
+ <img align="center" alt="PRISMA" src="https://img.shields.io/badge/Prisma-ORM-purple">
+</div>
+<h3>DATABASE</h3>
+<div align="center">
+  <img align="center" alt="POSTGRES" src="https://img.shields.io/badge/PostgreSQL-316192?logo=postgresql&logoColor=white">
+</div>
